@@ -11,4 +11,4 @@ Lyrics (via Genius)
 Loop modes
 MongoDB database support
 Runs 24/7 on any host, including a free Nexio Host plan
-Full source code, so you can customize anything
+Full source code, so you can customize anything.
